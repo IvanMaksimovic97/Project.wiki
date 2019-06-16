@@ -1,6 +1,8 @@
 # MVC
 MVC je glavni sloj projekta za komunikaciju servera i klijenta pored API-ja. Sadrži foldere Controllers, Models, Views.
 
+Folder Views sadrži folder sa nazivom kontrolera u kom se nalaze cshtml stranice za svaki View.
+
 Kontroler je klasa u kojoj su definisani metodi(funkcije) koji će biti pozvani u zavisnosti od vrste HTTP zahteva.
 
 HTTP zahtev se šalje URL adresom primer: http://Movies.
