@@ -1,9 +1,7 @@
 # API
-
 API je glavni sloj projekta za komunikaciju servera i klijenta. Sadrži folder Controllers.
 
 # Controllers
-
 Ovaj folder sadrži kontroler za glavne tabele u bazi podataka po jedan za svaku.
 
 Kontroler je klasa u kojoj su definisani metodi(funkcije) koji će biti pozvani u zavisnosti od vrste HTTP zahteva.
@@ -16,7 +14,6 @@ Po završetku metode, klijentu se vraća odgovarajući HTTP statusni kod koji uk
 U projekat je ubačena Swagger specifikacija koja pravi korisnički interfejs na osnovu metoda kontrolera i omogućava olakšano slanje zahteva serveru.
 
 # Primer
-
 Korisnik unosi parametre po kojoj želi da izvrši pretragu. Ukoliko ne unese dohvatiće se svi filmovi.
 
 ![getyahtev](https://i.ibb.co/34rLXsY/getzahtev.png)
@@ -29,3 +26,16 @@ Na osnovu rute poziva se određena metoda kontrolera.
 Po završetku metode ukoliko se nije desila greška, korisniku se vraćaju podaci u formatu JSON-a i HTTP statusni kod 200 koji označava da je zahtev primljen i uspešno obrađen.
 
 ![respnonsejson](https://i.ibb.co/k50WkFR/response.png)
+
+# Primer 2 - Delete
+Korisnik unosi id filma kojeg želi da obriše
+
+![ddl](https://i.ibb.co/jGjdqL3/delete.png)
+
+metoda kontrolera
+
+![cdelete](https://i.ibb.co/m9V10Qg/cdelete.png)
+
+Uspešno odrađen Delete
+
+![sccss](https://i.ibb.co/C2zxzkv/delete204.png)
