@@ -7,4 +7,4 @@ Projekat (Solution) sadrzi 7 projekata: EntityFramework_DataAccess, EfCommands, 
 Ovi projekti će biti objašnjeni u narednim Wiki stranama.
 
 Veze između projekata:
-![database-diagram](https://i.ibb.co/vwxxKkc/Database.png)
+![database-diagram](https://i.ibb.co/GkXJf8z/Db.png)
